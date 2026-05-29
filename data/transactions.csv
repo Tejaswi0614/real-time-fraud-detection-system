@@ -1,0 +1,11 @@
+transaction_id,user_id,amount,merchant,location,device_id,transaction_hour,transactions_last_1hr,is_new_location,is_fraud
+TXN1001,U101,120.50,Amazon,New York,D101,10,2,0,0
+TXN1002,U102,45.20,Walmart,Chicago,D102,14,1,0,0
+TXN1003,U103,9800.00,CryptoExchange,Miami,D999,2,9,1,1
+TXN1004,U104,76.35,Target,Dallas,D104,12,1,0,0
+TXN1005,U105,15000.00,LuxuryStore,Las Vegas,D888,3,12,1,1
+TXN1006,U106,230.00,BestBuy,Seattle,D106,18,2,0,0
+TXN1007,U107,6700.00,ElectronicsHub,Miami,D777,1,8,1,1
+TXN1008,U108,35.99,Starbucks,Boston,D108,9,1,0,0
+TXN1009,U109,89.50,Uber,Denver,D109,20,3,0,0
+TXN1010,U110,11200.00,OnlineCasino,Las Vegas,D666,4,10,1,1

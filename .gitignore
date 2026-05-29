@@ -1,0 +1,17 @@
+venv/
+env/
+.venv/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+__pycache__/
+*.pyc
+
+frontend/node_modules/
+frontend/dist/
+
+output/*.db
+output/*.csv
+
+.env
